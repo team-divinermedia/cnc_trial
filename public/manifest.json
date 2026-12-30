@@ -1,0 +1,16 @@
+{
+  "name": "CNC Commercial Laundry",
+  "short_name": "CNC Laundry",
+  "description": "Concept n Contact — Commercial hotel linen chalan, wash-floor, and Vyapar summary portal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0076D1",
+  "icons": [
+    {
+      "src": "/cnc-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
