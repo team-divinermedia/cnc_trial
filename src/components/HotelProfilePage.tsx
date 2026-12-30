@@ -597,7 +597,7 @@ export function HotelProfilePage({
                     type="tel"
                     value={phoneDraft}
                     onChange={(e) => setPhoneDraft(e.target.value)}
-                    placeholder="+91 98250 11242"
+                    placeholder="9924310049"
                     className="flex-1 min-w-0 h-9 px-3 rounded-xl text-xs font-semibold tnum outline-none"
                     style={{ background: "var(--bg-subtle)", border: "1px solid var(--border-strong)" }}
                     autoFocus

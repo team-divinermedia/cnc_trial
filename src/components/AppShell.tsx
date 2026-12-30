@@ -721,9 +721,9 @@ export function AppShell({
         : adminPhone;
   const currentPin =
     role === "hotel"
-      ? curHotelStaff?.pin ?? "1111"
+      ? curHotelStaff?.pin ?? "1234"
       : role === "laundry"
-        ? curLaundryStaff?.pin ?? "4321"
+        ? curLaundryStaff?.pin ?? "1234"
         : adminPin;
 
   const [acctPhone, setAcctPhone] = useState(currentPhone);

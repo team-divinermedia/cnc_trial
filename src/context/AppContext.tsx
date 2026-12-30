@@ -148,7 +148,7 @@ interface AppContextValue extends AppState {
   resetDemoData: () => void;
 }
 
-const STORAGE_KEY = "cnc_laundry_v3_state_v6";
+const STORAGE_KEY = "cnc_laundry_v3_state_v7";
 
 function pushNotification(
   prev: AppState,
@@ -180,7 +180,7 @@ const defaultState: AppState = {
   activeHotelId: "hillock",
   activeHotelStaffId: "hs-1",
   activeStaffId: "ls-1",
-  adminPhone: "+91 98250 00001",
+  adminPhone: "9924310049",
   adminLoginCode: "cnc_admin",
   laundryLoginCode: "cnc_plant",
   adminPin: "1234",
